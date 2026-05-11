@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surveyor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Survey Harga Bahan Baku</h1>
+
+      <form id="formInput" class="form-input">
+        <div class="form-group">
+          <label>Nama Vendor</label>
+          <input
+            type="text"
+            id="vendor"
+            placeholder="Cth: PT Maju Jaya"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Nama Bahan Baku</label>
+          <input type="text" id="material" placeholder="Cth: Besi" required />
+        </div>
+
+        <div class="form-group">
+          <label>Harga (Rp)</label>
+          <input type="number" id="price" placeholder="Cth: 50000" required />
+        </div>
+
+        <button type="submit">Tambah Data</button>
+      </form>
+
+      <div id="dataList" class="data-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
